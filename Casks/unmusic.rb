@@ -6,7 +6,7 @@ cask "unmusic" do
 
   url "https://github.com/mohammadrony/unmusic/releases/download/v#{version}/UnMusic-#{version}-macOS-#{arch}.dmg"
   name "UnMusic"
-  desc "Pure human voice, free from instruments — real-time local AI vocal isolation"
+  desc "Pure human voice, free from instruments. real-time local AI vocal isolation"
   homepage "https://github.com/mohammadrony/unmusic"
 
   depends_on arch: :arm64
