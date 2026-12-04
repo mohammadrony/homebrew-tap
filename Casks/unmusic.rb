@@ -1,8 +1,8 @@
 cask "unmusic" do
   arch arm: "arm64"
 
-  version "1.0.1"
-  sha256 "3b1188c64222ac94df0d27be26e22cba5f9923d7969595f854b880abdd41aa03"
+  version "1.0.2"
+  sha256 "470ab063cd98cddd34d303e3e5b215531b72f79bf1a454bdd358c0b8dd5de731"
 
   url "https://github.com/mohammadrony/unmusic/releases/download/v#{version}/UnMusic-#{version}-macOS-#{arch}.dmg"
   name "UnMusic"
